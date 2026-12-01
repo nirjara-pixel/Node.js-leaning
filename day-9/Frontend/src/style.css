@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+    font-family: system-ui, 'Poppins', sans-serif;
+}
+#root{
+    width: 100%;
+    height: 100%;
+} 
+.notes{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-block : 1 rem;
+    padding-inline: 1rem;
+
+    gap : 1rem;
+}
+.note{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f5f5;
+}
